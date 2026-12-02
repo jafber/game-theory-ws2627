@@ -3,6 +3,7 @@ Code for Exercise 2. Fill in the marked TODOs in the methods and submit this fil
 !DO NOT change other code or the method signatures!
 """
 from abstract_agent import AbstractAgent
+from math import floor
 #TODO: You may add imports here. Apart from standard library packages, you may use pandas, scipy and numpy.
 
 class Agent(AbstractAgent):
@@ -16,8 +17,7 @@ class Agent(AbstractAgent):
         :return: The payment that your agent contributes.
         """
 
-        #TODO: Implement Exercise 1 a) here!
-        return 0.0
+        return 0
 
     def get_payment_basic_subgroups(self, alpha: float, budget: float, subgroup_size: int,
                                     total_player_count: int) -> float:
@@ -32,8 +32,7 @@ class Agent(AbstractAgent):
         :return: The payment that your agent contributes
         """
 
-        #TODO: Implement Exercise 1 b) here!
-        return 0.0
+        return budget if alpha - 1 > subgroup_size * alpha / total_player_count else 0
 
     def get_payment_punishment(self, alpha: float, beta:float, budget:float, subgroup_size: int, total_player_count: int) -> float:
         """
@@ -47,8 +46,16 @@ class Agent(AbstractAgent):
         :return: The payment that your agent contributes.
         """
 
-        #TODO: Implement Exercise 2 here!
-        return 0.0
+        margin_ua_no_punishment = alpha - 1
+        margin_ua_with_punishment = alpha - 1 + (subgroup_size - 1) * beta / subgroup_size
+        margin_u_avg = (subgroup_size / total_player_count) * (alpha - beta / (2 * subgroup_size))
+
+        if margin_ua_with_punishment < margin_u_avg:
+            return 0
+        elif margin_u_avg < margin_ua_no_punishment:
+            return budget
+        else:
+            return 0.5 * budget
 
     def get_payment_discrete(self, alpha: float, budget:float, cost:float, subgroup_size: int, total_player_count: int) -> float:
         """
@@ -62,5 +69,5 @@ class Agent(AbstractAgent):
         :return: The payment that your agent contributes.
         """
 
-        #TODO: Implement Exercise 3 here!
-        return 0.0
+        max_affordable_purchase = floor(budget / cost) * cost
+        return max_affordable_purchase if alpha - 1 > subgroup_size * alpha / total_player_count else 0
