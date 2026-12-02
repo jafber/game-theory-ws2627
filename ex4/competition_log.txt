@@ -1,0 +1,135 @@
+Competition started with 9 agents
+Starting competition non-noisy with 9 agents
+Ran competition for 10 stages:
+Scores and data since last log (Sorted):
+1. CAPRI with 30% random defect: 96.30 | Temp Defect Ratio: 0.65
+2. Tit for tat: 95.10 | Temp Defect Ratio: 0.28
+3. CAPRI with 10% random defect: 94.30 | Temp Defect Ratio: 0.47
+4. Your Agent: 89.60 | Temp Defect Ratio: 0.35
+5. CAPRI with 50% random defect: 88.10 | Temp Defect Ratio: 0.81
+6. Soft majority: 84.70 | Temp Defect Ratio: 0.26
+7. Dummy Agent: 81.60 | Temp Defect Ratio: 0.52
+8. Always defect: 80.40 | Temp Defect Ratio: 1.00
+9. Always cooperate: 72.60 | Temp Defect Ratio: 0.00
+Total Scores and data (Sorted):
+1. CAPRI with 30% random defect: 96.30 | Total Defect Ratio: 0.65
+2. Tit for tat: 95.10 | Total Defect Ratio: 0.28
+3. CAPRI with 10% random defect: 94.30 | Total Defect Ratio: 0.47
+4. Your Agent: 89.60 | Total Defect Ratio: 0.35
+5. CAPRI with 50% random defect: 88.10 | Total Defect Ratio: 0.81
+6. Soft majority: 84.70 | Total Defect Ratio: 0.26
+7. Dummy Agent: 81.60 | Total Defect Ratio: 0.52
+8. Always defect: 80.40 | Total Defect Ratio: 1.00
+9. Always cooperate: 72.60 | Total Defect Ratio: 0.00
+Ran competition for 500 stages:
+Scores and data since last log (Sorted):
+1. Your Agent: 79.17 | Temp Defect Ratio: 0.58
+2. Tit for tat: 76.67 | Temp Defect Ratio: 0.56
+3. Soft majority: 76.47 | Temp Defect Ratio: 0.55
+4. CAPRI with 10% random defect: 70.65 | Temp Defect Ratio: 0.95
+5. CAPRI with 30% random defect: 70.17 | Temp Defect Ratio: 0.98
+6. Always defect: 70.15 | Temp Defect Ratio: 1.00
+7. CAPRI with 50% random defect: 69.63 | Temp Defect Ratio: 0.99
+8. Dummy Agent: 67.00 | Temp Defect Ratio: 0.49
+9. Always cooperate: 52.88 | Temp Defect Ratio: 0.00
+Total Scores and data (Sorted):
+1. Tit for tat: 171.77 | Total Defect Ratio: 0.55
+2. Your Agent: 168.77 | Total Defect Ratio: 0.58
+3. CAPRI with 30% random defect: 166.47 | Total Defect Ratio: 0.97
+4. CAPRI with 10% random defect: 164.95 | Total Defect Ratio: 0.94
+5. Soft majority: 161.17 | Total Defect Ratio: 0.55
+6. CAPRI with 50% random defect: 157.73 | Total Defect Ratio: 0.98
+7. Always defect: 150.55 | Total Defect Ratio: 1.00
+8. Dummy Agent: 148.60 | Total Defect Ratio: 0.49
+9. Always cooperate: 125.48 | Total Defect Ratio: 0.00
+Ran competition for 10000 stages:
+Scores and data since last log (Sorted):
+1. Your Agent: 78.25 | Temp Defect Ratio: 0.59
+2. Tit for tat: 76.33 | Temp Defect Ratio: 0.56
+3. Soft majority: 76.25 | Temp Defect Ratio: 0.56
+4. Always defect: 70.01 | Temp Defect Ratio: 1.00
+5. CAPRI with 50% random defect: 69.43 | Temp Defect Ratio: 0.99
+6. CAPRI with 30% random defect: 69.00 | Temp Defect Ratio: 0.98
+7. CAPRI with 10% random defect: 68.62 | Temp Defect Ratio: 0.97
+8. Dummy Agent: 66.73 | Temp Defect Ratio: 0.50
+9. Always cooperate: 52.50 | Temp Defect Ratio: 0.00
+Total Scores and data (Sorted):
+1. Tit for tat: 248.10 | Total Defect Ratio: 0.56
+2. Your Agent: 247.02 | Total Defect Ratio: 0.59
+3. Soft majority: 237.42 | Total Defect Ratio: 0.56
+4. CAPRI with 30% random defect: 235.47 | Total Defect Ratio: 0.98
+5. CAPRI with 10% random defect: 233.57 | Total Defect Ratio: 0.97
+6. CAPRI with 50% random defect: 227.17 | Total Defect Ratio: 0.99
+7. Always defect: 220.56 | Total Defect Ratio: 1.00
+8. Dummy Agent: 215.33 | Total Defect Ratio: 0.50
+9. Always cooperate: 177.98 | Total Defect Ratio: 0.00
+Resetting data and scores 
+
+
+Starting noisy competition with 9 agents...
+Ran competition for 10 stages:
+Scores and data since last log (Sorted):
+1. Always defect: 90.40 | Temp Defect Ratio: 1.00
+2. CAPRI with 10% random defect: 90.10 | Temp Defect Ratio: 0.58
+3. CAPRI with 50% random defect: 88.10 | Temp Defect Ratio: 0.81
+4. CAPRI with 30% random defect: 87.40 | Temp Defect Ratio: 0.69
+5. Tit for tat: 85.70 | Temp Defect Ratio: 0.39
+6. Your Agent: 84.60 | Temp Defect Ratio: 0.48
+7. Soft majority: 79.70 | Temp Defect Ratio: 0.40
+8. Dummy Agent: 76.60 | Temp Defect Ratio: 0.51
+9. Always cooperate: 65.40 | Temp Defect Ratio: 0.00
+Total Scores and data (Sorted):
+1. Always defect: 90.40 | Total Defect Ratio: 1.00
+2. CAPRI with 10% random defect: 90.10 | Total Defect Ratio: 0.58
+3. CAPRI with 50% random defect: 88.10 | Total Defect Ratio: 0.81
+4. CAPRI with 30% random defect: 87.40 | Total Defect Ratio: 0.69
+5. Tit for tat: 85.70 | Total Defect Ratio: 0.39
+6. Your Agent: 84.60 | Total Defect Ratio: 0.48
+7. Soft majority: 79.70 | Total Defect Ratio: 0.40
+8. Dummy Agent: 76.60 | Total Defect Ratio: 0.51
+9. Always cooperate: 65.40 | Total Defect Ratio: 0.00
+Ran competition for 500 stages:
+Scores and data since last log (Sorted):
+1. Always defect: 77.17 | Temp Defect Ratio: 1.00
+2. CAPRI with 10% random defect: 76.48 | Temp Defect Ratio: 0.87
+3. CAPRI with 50% random defect: 76.43 | Temp Defect Ratio: 0.94
+4. CAPRI with 30% random defect: 75.55 | Temp Defect Ratio: 0.91
+5. Your Agent: 74.84 | Temp Defect Ratio: 0.79
+6. Soft majority: 69.45 | Temp Defect Ratio: 0.68
+7. Tit for tat: 69.16 | Temp Defect Ratio: 0.63
+8. Dummy Agent: 67.42 | Temp Defect Ratio: 0.51
+9. Always cooperate: 42.84 | Temp Defect Ratio: 0.00
+Total Scores and data (Sorted):
+1. Always defect: 167.57 | Total Defect Ratio: 1.00
+2. CAPRI with 10% random defect: 166.58 | Total Defect Ratio: 0.86
+3. CAPRI with 50% random defect: 164.53 | Total Defect Ratio: 0.94
+4. CAPRI with 30% random defect: 162.95 | Total Defect Ratio: 0.91
+5. Your Agent: 159.44 | Total Defect Ratio: 0.79
+6. Tit for tat: 154.86 | Total Defect Ratio: 0.63
+7. Soft majority: 149.15 | Total Defect Ratio: 0.68
+8. Dummy Agent: 144.02 | Total Defect Ratio: 0.51
+9. Always cooperate: 108.24 | Total Defect Ratio: 0.00
+Ran competition for 10000 stages:
+Scores and data since last log (Sorted):
+1. Always defect: 77.30 | Temp Defect Ratio: 1.00
+2. CAPRI with 50% random defect: 76.54 | Temp Defect Ratio: 0.95
+3. CAPRI with 30% random defect: 76.11 | Temp Defect Ratio: 0.92
+4. CAPRI with 10% random defect: 75.58 | Temp Defect Ratio: 0.88
+5. Your Agent: 73.36 | Temp Defect Ratio: 0.82
+6. Tit for tat: 67.77 | Temp Defect Ratio: 0.64
+7. Soft majority: 67.57 | Temp Defect Ratio: 0.71
+8. Dummy Agent: 66.62 | Temp Defect Ratio: 0.50
+9. Always cooperate: 42.39 | Temp Defect Ratio: 0.00
+Total Scores and data (Sorted):
+1. Always defect: 244.87 | Total Defect Ratio: 1.00
+2. CAPRI with 10% random defect: 242.16 | Total Defect Ratio: 0.88
+3. CAPRI with 50% random defect: 241.06 | Total Defect Ratio: 0.95
+4. CAPRI with 30% random defect: 239.06 | Total Defect Ratio: 0.92
+5. Your Agent: 232.80 | Total Defect Ratio: 0.82
+6. Tit for tat: 222.63 | Total Defect Ratio: 0.64
+7. Soft majority: 216.72 | Total Defect Ratio: 0.71
+8. Dummy Agent: 210.64 | Total Defect Ratio: 0.50
+9. Always cooperate: 150.63 | Total Defect Ratio: 0.00
+Resetting data and scores 
+
+
