@@ -62,9 +62,16 @@ def get_agents_from_path() -> list[AbstractAgent]:
 
 
 def get_agents() -> list[AbstractAgent]:
-    return [agent.Agent("Your Agent"), dummy_agent.Agent("Dummy Agent 1"), dummy_agent.Agent("Dummy Agent 2"),
-            dummy_agent.Agent("Dummy Agent 3"),
-            dummy_agent.Agent("Dummy Agent 4")]
+    return [agent.Agent("Your Agent"),
+            dummy_agent.Agent("Dummy Agent"),
+            dummy_agent.AlwaysC("Always cooperate"),
+            dummy_agent.AlwaysD("Always defect"),
+            dummy_agent.TFT("Tit for tat"),
+            dummy_agent.SoftMajo("Soft majority"),
+            dummy_agent.CAPRI10("CAPRI with 10% random defect"),
+            dummy_agent.CAPRI30("CAPRI with 30% random defect"),
+            dummy_agent.CAPRI50("CAPRI with 50% random defect"),
+            ]
 
 
 ############### SIMULATION CODE ###############################
